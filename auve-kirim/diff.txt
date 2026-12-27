@@ -1,0 +1,9 @@
+﻿AUVE — Status diff.txt
+Tanggal: 2026-12-25
+
+Tidak ada repositori Git (.git) di root proyek C:\Users\INFINIX\.gemini\antigravity\scratch\auve, sehingga riwayat git log / git diff saat modul :core-auveapi dilepas tidak tersedia.
+
+Catatan faktual yang terkonfirmasi dari kondisi disk saat ini:
+- Modul core-auveapi/ tetap utuh di disk, tidak ikut tercantum di settings.gradle.kts maupun pp/build.gradle.kts.
+- Folder 	hird_party/innertubex/ dan 	hird_party/metrolist-player/ tetap utuh di disk.
+- Modul eature-live/ dan eature-video/ juga tetap utuh di disk namun tidak diikutkan di settings.gradle.kts / pp/build.gradle.kts.
