@@ -19,6 +19,7 @@ dependencyResolutionManagement {
         mavenCentral()
         maven("https://jitpack.io") {
             content {
+                includeGroup("com.github.MetrolistGroup")
                 includeGroup("com.github.MetrolistGroup.quackjs")
             }
         }
@@ -28,12 +29,6 @@ dependencyResolutionManagement {
 rootProject.name = "AUVE"
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
-
-includeBuild("third_party/innertubex") {
-    dependencySubstitution {
-        substitute(module("com.auve.vendor:innertubex")).using(project(":"))
-    }
-}
 
 include(
     ":app",
