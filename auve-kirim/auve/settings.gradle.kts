@@ -17,12 +17,23 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        maven("https://jitpack.io") {
+            content {
+                includeGroup("com.github.MetrolistGroup.quackjs")
+            }
+        }
     }
 }
 
 rootProject.name = "AUVE"
 
 enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
+
+includeBuild("third_party/innertubex") {
+    dependencySubstitution {
+        substitute(module("com.auve.vendor:innertubex")).using(project(":"))
+    }
+}
 
 include(
     ":app",
@@ -31,6 +42,7 @@ include(
     ":core-network",
     ":core-database",
     ":core-player",
+    ":core-auveapi",
     ":feature-home",
     ":feature-search",
     ":feature-library",
