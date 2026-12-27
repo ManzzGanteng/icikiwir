@@ -88,6 +88,7 @@ dependencies {
     implementation(projects.coreNetwork)
     implementation(projects.coreDatabase)
     implementation(projects.corePlayer)
+    implementation(projects.coreAuveapi)
 
     implementation(projects.featureHome)
     implementation(projects.featureSearch)
