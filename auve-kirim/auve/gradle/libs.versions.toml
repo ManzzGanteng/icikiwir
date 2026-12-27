@@ -6,6 +6,8 @@ ksp = "2.3.16"
 compileSdk = "37"
 targetSdk = "36"
 minSdk = "26"
+innertubex = "v0.13.1"
+ktor = "3.3.1"
 
 # Core & Coroutines
 coreKtx = "1.18.0"
