@@ -31,6 +31,7 @@ kotlin {
 
 dependencies {
     implementation(projects.core)
+    implementation(libs.innertubex)
     implementation(libs.androidx.core.ktx)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.bundles.media3)
